@@ -28,7 +28,10 @@ Entregar el costo unitario actualizado de cada producto, a precios vigentes, com
 | Productos dispersos en hojas sueltas | 78 productos en 3 sedes |
 
 ## Dashboard (Power BI)
-Capturas del dashboard: se publican en breve.
+![Resumen](imagenes/Dashboard_Resumen.png)
+![Detalle](imagenes/Dashboard_Detalle.png)
+
+En la página **Detalle**, al seleccionar un producto se ve su receta completa con el costo de cada ingrediente, la mano de obra y el horno.
 
 ## Hallazgos
 - La **materia prima es ~81 % del costo**: el precio de los insumos es la principal palanca de margen.
@@ -38,6 +41,7 @@ Capturas del dashboard: se publican en breve.
 
 ## Archivos
 - [`datos/Modelo_Costeo_Panaderia.xlsx`](datos/Modelo_Costeo_Panaderia.xlsx): modelo en tablas, listo para Power BI.
+- [`dashboard/Dashboard_Costos_Panaderia.pbix`](dashboard/Dashboard_Costos_Panaderia.pbix): se abre con Power BI Desktop (gratis).
 
 **Herramientas:** Excel (BUSCARV/INDEX-MATCH, SUMAR.SI.CONJUNTO, SI.ERROR, tablas, formato condicional) · Power BI (modelo de datos, DAX, segmentaciones, formato condicional).
 
